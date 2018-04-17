@@ -50,9 +50,9 @@ Welcome to the dedu_mis wiki!
 		],
 		"examinations": [
 			{
-				"exam_type":"",										/* Regular, supplementary, practical, OSCE */
+				"exam_type":"",										 
 				"exam_description": "Pre-test",
-				"exam_eligible": true,						/* Can they attend - algorithm required */
+				"exam_eligible": true,						
 				"exam_attended": true,						
 				"exam_grade": ""
 			}
@@ -67,7 +67,7 @@ Welcome to the dedu_mis wiki!
 		{
 			"slots": [ 
 				{
-					"slot_request_sequence_number":"",					/* should it go under contact programs */
+					"slot_request_sequence_number":"",					
 					"slot_allocated": true
 				}
 			]
