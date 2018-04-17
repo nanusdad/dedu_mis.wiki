@@ -4,8 +4,8 @@ Welcome to the dedu_mis wiki!
 
 ```json
 {
-	"course_name":"Master in Medicine Family Medicine",
-	"course_short_name":"MMED",
+	"course_name":"",
+	"course_short_name":"",
 	"duration": {
 		"duration_count":2,
 		"duration_period": "year",
