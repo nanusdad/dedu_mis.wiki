@@ -44,9 +44,9 @@
 	"mothername": "",
 	"gender": "",
 	"aadharnumber": "",
-	"academics": "",			// From "course" JSON
-	"attendance": "",			//From "course" JSON
-	"fees": "",                 //From "course" JSON
+	"academics": "",			// From course.json
+	"attendance": "",			//From course.json
+	"fees": "",                 //From course.json
 	"project": {
 		"project_submitted": ["Yes","No"]},
 		"project_marks": ""
