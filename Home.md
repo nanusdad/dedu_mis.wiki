@@ -1,3 +1,3 @@
 Welcome to the dedu_mis wiki!
 
-* [Batch JSON](Batch JSON)
+* [Batch JSON](https://github.com/nanusdad/dedu_mis/wiki/Batch.json)
